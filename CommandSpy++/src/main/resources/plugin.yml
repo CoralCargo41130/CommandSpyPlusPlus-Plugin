@@ -1,0 +1,16 @@
+name: CommandSpyPlusPlus
+version: 3.0.0
+main: com.coralacargo.commandspyplusplus.CommandSpyPlusPlus
+api-version: '1.21'
+author: CoralCargo41130
+description: 一个简单的指令监听插件。
+
+commands:
+  spy:
+    description: 管理指令监听。
+    usage: /spy [from|mask|unmask|add|remove|lang|commandblockputout]
+
+permissions:
+  commandspyplusplus.spy:
+    description: 允许开启或关闭指令监听。
+    default: op
